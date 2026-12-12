@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng nhập – LopHocPlus</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+  <header id="site-header"></header>
+  <main class="wrap">
+    <div class="auth-box">
+      <h1 class="page-title">Tài khoản</h1>
+      <div class="chips" role="group" aria-label="Chọn chức năng">
+        <button class="chip" id="show-login" type="button" aria-pressed="true">Đăng nhập</button>
+        <button class="chip" id="show-register" type="button" aria-pressed="false">Đăng ký học sinh</button>
+      </div>
+
+      <form id="login-form" class="card" novalidate>
+        <label for="l-email">Email</label>
+        <input id="l-email" type="email" maxlength="254" autocomplete="username">
+        <label for="l-pass">Mật khẩu</label>
+        <input id="l-pass" type="password" maxlength="128" autocomplete="current-password">
+        <p id="login-msg" class="msg" role="alert"></p>
+        <button class="btn" type="submit">Đăng nhập</button>
+      </form>
+
+      <form id="register-form" class="card" hidden novalidate>
+        <label for="r-name">Họ và tên</label>
+        <input id="r-name" type="text" maxlength="50" autocomplete="name">
+        <label for="r-email">Email</label>
+        <input id="r-email" type="email" maxlength="254" autocomplete="email">
+        <label for="r-pass">Mật khẩu (từ 8 ký tự, có chữ hoa, chữ thường và số)</label>
+        <input id="r-pass" type="password" maxlength="128" autocomplete="new-password">
+        <label class="opt"><input id="r-terms" type="checkbox"> Tôi đồng ý với điều khoản sử dụng</label>
+        <p id="reg-msg" class="msg" role="alert"></p>
+        <button class="btn" type="submit">Tạo tài khoản</button>
+      </form>
+
+      <div class="card">
+        <h3>Tài khoản demo</h3>
+        <p class="muted">Bấm để điền sẵn. Mật khẩu chung: <b>Demo@1234</b></p>
+        <div class="row">
+          <button class="btn ghost sm" type="button" data-demo="lan@lophocplus.vn">Giảng viên (Cô Lan)</button>
+          <button class="btn ghost sm" type="button" data-demo="an@lophocplus.vn">Học sinh (Nguyễn An)</button>
+          <button class="btn ghost sm" type="button" data-demo="binh@lophocplus.vn">Học sinh (Trần Bình)</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

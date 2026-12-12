@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khóa học – LopHocPlus</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="courses">
+  <header id="site-header"></header>
+  <main class="wrap">
+    <h1 class="page-title">Khóa học</h1>
+    <div class="row" style="margin-bottom:12px">
+      <input id="search" type="search" maxlength="100" placeholder="Tìm khóa học…" aria-label="Tìm khóa học" style="flex:1 1 240px">
+    </div>
+    <p id="count" class="muted" aria-live="polite"></p>
+    <div id="empty" class="card" role="alert" hidden></div>
+    <div id="course-list" class="grid"></div>
+    <section style="margin-top:28px">
+      <h2>So sánh C/C++, Java và Python</h2>
+      <p class="muted">Gợi ý chọn lớp: mới bắt đầu nên học Python hoặc Java; muốn hiểu cách máy tính quản lý bộ nhớ thì học C/C++.</p>
+      <div class="card table-wrap">
+        <table>
+          <thead><tr><th>Tiêu chí</th><th>C/C++</th><th>Java</th><th>Python</th></tr></thead>
+          <tbody>
+            <tr><td>Cách thực thi</td><td>Biên dịch thẳng thành mã máy</td><td>Biên dịch ra bytecode, chạy trên JVM</td><td>Thông dịch (biên dịch sang bytecode rồi chạy)</td></tr>
+            <tr><td>Kiểu dữ liệu</td><td>Tĩnh</td><td>Tĩnh</td><td>Động</td></tr>
+            <tr><td>Quản lý bộ nhớ</td><td>Thủ công (malloc/free, new/delete)</td><td>Tự động (garbage collector)</td><td>Tự động (đếm tham chiếu và garbage collector)</td></tr>
+            <tr><td>Tốc độ chạy</td><td>Rất nhanh</td><td>Nhanh</td><td>Chậm hơn</td></tr>
+            <tr><td>Độ khó khi bắt đầu</td><td>Cao (con trỏ, bộ nhớ)</td><td>Trung bình</td><td>Thấp</td></tr>
+            <tr><td>Ứng dụng tiêu biểu</td><td>Hệ điều hành, hệ thống nhúng, game, phần mềm hiệu năng cao</td><td>Ứng dụng doanh nghiệp, Android, hệ thống lớn</td><td>Phân tích dữ liệu, AI, web, tự động hóa, giáo dục</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>
