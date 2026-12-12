@@ -26,7 +26,7 @@ a { color: var(--accent); }
 .muted { color: var(--muted); font-size: .9rem; }
 .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; width: 100%; }
 main { flex: 1; padding: 24px 0 48px; }
-.notice { background: var(--warn-soft); padding: 7px 16px; font-size: .8rem; text-align: center; border-bottom: 1px solid var(--border); }
+.notice { background: var(--warn-soft); padding: 7px 16px; font-size: .8rem; text-align: center; border-bottom: 1px solid var(--border); display: none}
 
 /* Thanh điều hướng */
 #site-header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
